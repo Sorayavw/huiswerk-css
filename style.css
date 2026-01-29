@@ -1,0 +1,54 @@
+header { background-color: rgb(255, 213, 0); padding: 100px;}
+table { border-style: outset; border-color: black;}
+td { width: 50px; height: 50px; text-align: center; vertical-align: middle; }
+img { max-width: 100%; height: auto; }
+
+#c1 {
+    background-color: rgb(1, 58, 58);
+}
+#c2 {
+    background-color: rgb(1, 131, 131);
+}
+#c3 {
+    background-color: rgb(4, 183, 183);
+}
+#c4 {
+    background-color: rgb(2, 252, 252);
+}
+#c5 {
+    background-color: rgb(1, 26, 58);
+}
+#c6 {
+    background-color: rgb(1, 53, 121);
+}
+#c7 {
+    background-color: rgb(3, 75, 169);
+}
+#c8 {
+    background-color: rgb(3, 111, 253);
+}
+#c9 {
+    background-color: rgb(47, 1, 58);
+}
+#c10 {
+    background-color: rgb(81, 2, 101);
+}
+#c11 {
+    background-color: rgb(128, 2, 159);
+}
+#c12 {
+    background-color: rgb(200, 2, 250);
+}
+#c13 {
+    background-color: rgb(58, 1, 12);
+}
+#c14 {
+    background-color: rgb(116, 2, 24);
+}
+#c15 {
+    background-color: rgb(159, 2, 34);
+}
+#c16 {
+    background-color: rgb(251, 4, 53);
+}
+footer {background-color: rgb(127, 4, 149); padding: 100px;}
